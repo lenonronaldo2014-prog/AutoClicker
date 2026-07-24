@@ -10,7 +10,10 @@ sequência em loop — tudo por cima do app que quiser automatizar.
 - Tempo entre cliques em ms, segundos ou minutos
 - Tamanho do alvo ajustável, com modo minimalista (só ponto + número)
 - Painel de controle flutuante — em pé ou deitado, com tamanho ajustável
-- Perfis: salvar e carregar conjuntos de alvos
+- Painel recolhível durante a execução: some da frente e deixa só o play, com
+  os alvos invisíveis, sem parar os cliques
+- Perfis: salvar, carregar e **compartilhar por código** — outra pessoa importa
+  o código e recria os mesmos alvos, ajustados ao tamanho da tela dela
 - Confirmação de clique com repetição automática
 - Atualização in-app: baixa a nova versão direto do GitHub
 - Interface em 6 idiomas: Português, English, Español, Français, Deutsch,
@@ -26,15 +29,29 @@ Pegue o APK mais recente na aba **[Releases](../../releases)**.
 ## Instalação
 
 1. Baixe o `APKClick-vX.Y.Z.apk` da última release.
-2. Abra o arquivo no celular. O Android vai avisar que é de "fonte
-   desconhecida" — isso é normal para apps fora da Play Store. Toque em
-   **Instalar mesmo assim** / **Permitir desta fonte**.
-3. Abra o APKClick e conceda as duas permissões que ele pede (o próprio app
+2. Abra o arquivo no celular. Se o Android pedir para **permitir instalar de
+   fonte desconhecida**, toque em **Configurações** e ligue a permissão para o
+   navegador ou gerenciador de arquivos que você usou; depois volte e confirme.
+3. Se aparecer o aviso do **Play Protect** ("app não verificada" / "app não
+   seguro"), toque em **Mais detalhes → Instalar mesmo assim**. Esse aviso é
+   automático para qualquer app fora da Play Store — não é acusação: o Google
+   apenas não reconhece a assinatura de um app que ele nunca escaneou.
+4. Abra o APKClick e conceda as duas permissões que ele pede (o próprio app
    guia você até elas):
    - **Serviço de acessibilidade** — é a única API do Android capaz de tocar na
      tela de outros apps sem root.
    - **Sobrepor outros apps** — desenha os alvos e o painel de controle por
      cima do app que você quer automatizar.
+
+### Por que o Play Protect avisa
+
+O APKClick usa o **serviço de acessibilidade** (para tocar na tela) e se
+**atualiza sozinho** baixando a nova versão do GitHub. As duas coisas são
+legítimas, mas caem em categorias que o Play Protect vigia de perto, então o
+aviso pode aparecer. O app é de código aberto, **não lê nem envia** o conteúdo
+das suas telas (veja [PRIVACY.md](PRIVACY.md)) e todas as versões são assinadas
+com a mesma chave. Você pode instalar com segurança tocando em **Instalar mesmo
+assim**.
 
 ## Como usar
 
@@ -52,7 +69,8 @@ Pegue o APK mais recente na aba **[Releases](../../releases)**.
 
 O APKClick usa a permissão de acessibilidade apenas para **enviar toques**. Ele
 declara a leitura de conteúdo de tela como desligada na sua configuração — não
-lê, não guarda e não envia o que aparece nas telas.
+lê, não guarda e não envia o que aparece nas telas. Detalhes completos em
+[PRIVACY.md](PRIVACY.md).
 
 ## Observações
 
