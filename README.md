@@ -4,6 +4,18 @@ Auto clicker para Android com alvos posicionáveis sobre outros apps. Você marc
 onde quer que os toques aconteçam, define o tempo entre eles e executa a
 sequência em loop — tudo por cima do app que quiser automatizar.
 
+## Recursos
+
+- Alvos arrastáveis sobre qualquer app, numerados na ordem da sequência
+- Tempo entre cliques em ms, segundos ou minutos
+- Tamanho do alvo ajustável, com modo minimalista (só ponto + número)
+- Painel de controle flutuante — em pé ou deitado, com tamanho ajustável
+- Perfis: salvar e carregar conjuntos de alvos
+- Confirmação de clique com repetição automática
+- Atualização in-app: baixa a nova versão direto do GitHub
+- Interface em 6 idiomas: Português, English, Español, Français, Deutsch,
+  Italiano
+
 ## Baixar
 
 Pegue o APK mais recente na aba **[Releases](../../releases)**.
